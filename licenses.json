@@ -1,15 +1,14 @@
 {
   "program": "amlakblus",
-  "updatedAt": "2026-12-23T13:08:29.107Z",
-  "activated": [
-    "AML-25BF-075C"
-  ],
+  "updatedAt": "2026-12-23T13:24:20.939Z",
+  "activated": [],
   "devices": {
     "AML-25BF-075C": {
-      "status": "active",
+      "status": "extend",
+      "days": 5,
+      "extendId": "ext_1798032267149",
       "note": "مكتبي",
-      "activatedAt": "2026-12-23T13:08:29.107Z",
-      "updatedAt": "2026-12-23T13:08:29.107Z"
+      "updatedAt": "2026-12-23T13:24:20.939Z"
     }
   }
 }
