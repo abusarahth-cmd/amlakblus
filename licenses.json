@@ -1,14 +1,15 @@
 {
   "program": "amlakblus",
-  "updatedAt": "2026-12-23T13:02:24.539Z",
-  "activated": [],
+  "updatedAt": "2026-12-23T13:02:39.027Z",
+  "activated": [
+    "AML-25BF-075C"
+  ],
   "devices": {
     "AML-25BF-075C": {
-      "status": "extend",
-      "days": 5,
-      "extendId": "ext_1798030945079",
+      "status": "active",
       "note": "عميل أملاك بلس — إدارة الأملاك العقارية",
-      "updatedAt": "2026-12-23T13:02:24.539Z"
+      "activatedAt": "2026-12-23T13:02:39.027Z",
+      "updatedAt": "2026-12-23T13:02:39.027Z"
     }
   }
 }
